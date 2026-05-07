@@ -1,0 +1,18 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Met Gala - Home</title>
+    <link rel="stylesheet" href="{% static 'celebridades/css/style.css' %}">
+</head>
+<body>
+    <h1>Bem-vindo ao Met Gala 2026</h1>
+    <nav>
+        <ul>
+            <li><a href="{% url 'celebridades:lista' %}">Ver Lista de Convidados</a></li>
+            <li><a href="{% url 'celebridades:confirmar' %}">Confirmar Presença</a></li>
+        </ul>
+    </nav>
+</body>
+</html>
